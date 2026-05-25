@@ -9,3 +9,4 @@ C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\n
 C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\refint\ExamManagementSystem.Core.dll
 C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.pdb
 C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ref\ExamManagementSystem.Core.dll
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.sourcelink.json

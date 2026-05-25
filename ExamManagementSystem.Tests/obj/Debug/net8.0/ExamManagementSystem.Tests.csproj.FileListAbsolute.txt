@@ -100,3 +100,4 @@ C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Tests\obj\Debug\
 C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Tests\obj\Debug\net8.0\ExamManagementSystem.Tests.pdb
 C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Tests\obj\Debug\net8.0\ExamManagementSystem.Tests.genruntimeconfig.cache
 C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Tests\obj\Debug\net8.0\ref\ExamManagementSystem.Tests.dll
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Tests\obj\Debug\net8.0\ExamManagementSystem.Tests.sourcelink.json
