@@ -1,0 +1,9 @@
+COMPLEXITY ANALYSIS - Exam Management System
+
+Function                  Time Complexity    Space Complexity
+------------------------------------------------------------
+MarkAbsent()              O(1)               O(1)
+MarkPresent()             O(1)               O(1)
+GenerateRecordID()        O(1)               O(1)
+IsValidRecord()           O(1)               O(1)
+GetAttendanceStatusText() O(1)               O(1)

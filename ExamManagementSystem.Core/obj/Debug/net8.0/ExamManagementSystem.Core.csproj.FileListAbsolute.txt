@@ -1,0 +1,11 @@
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\bin\Debug\net8.0\ExamManagementSystem.Core.deps.json
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\bin\Debug\net8.0\ExamManagementSystem.Core.dll
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\bin\Debug\net8.0\ExamManagementSystem.Core.pdb
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.dll
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\refint\ExamManagementSystem.Core.dll
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ExamManagementSystem.Core.pdb
+C:\Users\ASUS\Desktop\ExamManagementSystem\ExamManagementSystem.Core\obj\Debug\net8.0\ref\ExamManagementSystem.Core.dll
